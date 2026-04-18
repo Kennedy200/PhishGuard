@@ -1,0 +1,18 @@
+# Node dependencies
+frontend/node_modules/
+frontend/dist/
+
+# Python dependencies
+backend/venv/
+backend/__pycache__/
+backend/app/ml/*.pkl
+backend/app/ml/metrics.json
+backend/app/ml/dataset.csv
+
+# Database and Secrets
+backend/*.db
+backend/.env
+
+# OS files
+.DS_Store
+Thumbs.db
